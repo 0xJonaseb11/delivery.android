@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Food Delivery App
 
-# Run and deploy your AI Studio app
+A mobile-first food ordering and delivery tracking UI built with React. Browse restaurants, search menus, manage a cart, place orders, and follow live delivery status — all inside a polished phone-frame layout.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/9fc5e4dc-140d-488e-acee-014ad53f863c
+- **Explore** — Browse restaurants by category with filters for rating, delivery fee, and prep time
+- **Search** — Find restaurants and dishes by name, tags, or menu items
+- **Cart & checkout** — Add items, apply promo codes, and complete mock checkout
+- **Order tracking** — Follow order status from placed to delivered with driver chat
+- **Profile** — View and edit user details
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React 19 + TypeScript
+- Vite 6
+- Tailwind CSS 4
+- Motion (animations)
+- Lucide React (icons)
 
+## Getting Started
+
+**Prerequisites:** Node.js 18+
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+   ```bash
+   npm install
+   ```
+
+2. Start the dev server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Scripts
+
+| Command         | Description              |
+| --------------- | ------------------------ |
+| `npm run dev`   | Start development server |
+| `npm run build` | Build for production     |
+| `npm run preview` | Preview production build |
+| `npm run lint`  | Run TypeScript checks    |
+
+## Project Structure
+
+```
+src/
+├── components/     # UI components (cart, orders, restaurant views)
+├── data/           # Mock restaurant and menu data
+├── App.tsx         # Main app shell and navigation
+└── types.ts        # Shared TypeScript types
+```
