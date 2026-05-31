@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery App",
+  "description": "A modern, highly polished mobile food ordering and delivery tracking application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
